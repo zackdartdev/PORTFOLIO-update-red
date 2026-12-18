@@ -1,10 +1,10 @@
-# Portfólio · versão arquivada em Next.js
+# Portfolio · Archived Next.js edition
 
-O projeto está compactado em `zack-portfolio-updated.zip`. A raiz do Next.js fica em `proj/` dentro do arquivo. Use PowerShell, Node.js e npm.
+The project lives in `proj/` inside `zack-portfolio-updated.zip`. Use PowerShell for extraction. Use Node.js and npm. Open the URL printed by the development server.
 
-## No terminal
+## Terminal
 
-Na raiz do repositório, execute os comandos abaixo.
+Run these commands from the repository root.
 
 ```powershell
 Expand-Archive -LiteralPath ./zack-portfolio-updated.zip -DestinationPath ./local
@@ -13,8 +13,8 @@ npm install
 npm run dev
 ```
 
-## Notas de desenvolvimento
+## Development notes
 
-Confira o endereço informado pelo Next.js. Os componentes de abertura, formação e contato ficam em `components/`. Em outro terminal na pasta extraída, execute `npm run build` para validar a compilação.
+The hero, education and contact components live in `components/`. In another terminal, run `npm run build` from the extracted project directory.
 
-O Git acompanha o ZIP. Antes de publicar uma revisão, confira se a cópia inclui apenas o código e os recursos necessários. Deixe de fora credenciais, dependências e a saída de compilação.
+Git tracks the ZIP. Before publishing an update, check its contents. Exclude credentials, installed dependencies and build output.
